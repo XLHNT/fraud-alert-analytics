@@ -1,0 +1,47 @@
+table Baseline
+
+	measure 'Payments analysed' = CALCULATE(SUM(Baseline[Transactions]), Baseline[Period] = "Both days")
+		formatString: #,0
+
+	measure Frauds = CALCULATE(SUM(Baseline[Fraud count]), Baseline[Period] = "Both days")
+		formatString: #,0
+
+	measure 'Fraud rate' = CALCULATE(SUM(Baseline[Fraud rate pct]), Baseline[Period] = "Both days") / 100
+		formatString: 0.00%
+
+	column Period
+		dataType: string
+		summarizeBy: none
+		sourceColumn: Period
+
+	column Transactions
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Transactions
+
+	column 'Fraud count'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Fraud count
+
+	column 'Fraud rate pct'
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: Fraud rate pct
+
+	column 'Fraud EUR'
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: Fraud EUR
+
+	partition Baseline = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [#"Period" = Text.Type, #"Transactions" = Int64.Type, #"Fraud count" = Int64.Type, #"Fraud rate pct" = Number.Type, #"Fraud EUR" = Number.Type], {{"Day 1 (tuning)", 144786, 281, 0.194, 33239.0}, {"Day 2 (test)", 140021, 211, 0.151, 26889.0}, {"Both days", 284807, 492, 0.173, 60128.0}})
+				in
+					Source

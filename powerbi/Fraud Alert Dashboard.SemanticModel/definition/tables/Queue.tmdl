@@ -1,0 +1,42 @@
+table Queue
+
+	measure 'SQL rule' = SUM(Queue[Rule recall pct]) / 100
+		formatString: 0%
+
+	measure 'Logistic regression' = SUM(Queue[Model recall pct]) / 100
+		formatString: 0%
+
+	measure 'Net € saved per day' = SUM(Queue[Net EUR])
+		formatString: €#,0
+
+	column 'Reviews per day'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Reviews per day
+
+	column 'Rule recall pct'
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: Rule recall pct
+
+	column 'Model recall pct'
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: Model recall pct
+
+	column 'Net EUR'
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: Net EUR
+
+	partition Queue = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [#"Reviews per day" = Int64.Type, #"Rule recall pct" = Number.Type, #"Model recall pct" = Number.Type, #"Net EUR" = Number.Type], {{50, 23.7, 22.7, 2337.0}, {100, 45.0, 45.5, 10116.0}, {200, 78.2, 69.2, 14990.0}, {400, 82.5, 81.0, 14482.0}, {800, 83.9, 83.9, 13490.0}, {1600, 84.4, 84.4, 10319.0}})
+				in
+					Source

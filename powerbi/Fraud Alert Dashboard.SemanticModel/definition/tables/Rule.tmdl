@@ -1,0 +1,54 @@
+table Rule
+
+	measure 'Recall at 3+ points' = CALCULATE(SUM(Rule[Recall %]), Rule[Points needed] = 3) / 100
+		formatString: 0.0%
+
+	measure 'Precision at 3+ points' = CALCULATE(SUM(Rule[Precision %]), Rule[Points needed] = 3) / 100
+		formatString: 0.0%
+
+	measure 'False alarms at 3+ points' = CALCULATE(SUM(Rule[False alarms]), Rule[Points needed] = 3)
+		formatString: #,0
+
+	column 'Points needed'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Points needed
+
+	column Alerts
+		dataType: int64
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: Alerts
+
+	column 'Frauds caught'
+		dataType: int64
+		formatString: 0
+		summarizeBy: none
+		sourceColumn: Frauds caught
+
+	column 'Recall %'
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: Recall %
+
+	column 'Precision %'
+		dataType: double
+		formatString: 0.0
+		summarizeBy: none
+		sourceColumn: Precision %
+
+	column 'False alarms'
+		dataType: int64
+		formatString: #,0
+		summarizeBy: none
+		sourceColumn: False alarms
+
+	partition Rule = m
+		mode: import
+		source =
+				let
+					Source = #table(type table [#"Points needed" = Int64.Type, #"Alerts" = Int64.Type, #"Frauds caught" = Int64.Type, #"Recall %" = Number.Type, #"Precision %" = Number.Type, #"False alarms" = Int64.Type], {{1, 2714, 178, 84.4, 6.6, 2536}, {2, 276, 168, 79.6, 60.9, 108}, {3, 172, 158, 74.9, 91.9, 14}, {4, 119, 111, 52.6, 93.3, 8}})
+				in
+					Source

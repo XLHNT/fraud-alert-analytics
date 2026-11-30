@@ -1,6 +1,6 @@
 # Fraud Alert Analytics
 
-![SQL](https://img.shields.io/badge/SQL-DuckDB-blue) ![Python](https://img.shields.io/badge/Python-scikit--learn%20%7C%20matplotlib-yellow) ![Domain](https://img.shields.io/badge/Domain-Payments%20Fraud-red)
+![SQL](https://img.shields.io/badge/SQL-DuckDB-blue) ![Python](https://img.shields.io/badge/Python-scikit--learn%20%7C%20matplotlib-yellow) ![Domain](https://img.shields.io/badge/Domain-Payments%20Fraud-red) ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow)
 
 A fraud team can only review so many alerts a day. I wanted to know which transactions they should look at, how many reviews are worth doing, and whether a machine-learning model beats a simple SQL rule.
 
@@ -9,6 +9,10 @@ A fraud team can only review so many alerts a day. I wanted to know which transa
 **One command:** `pip install -r requirements.txt && python run.py` downloads the data, runs every query in [`sql/`](sql/), trains the benchmark model, draws the charts and writes [`results/summary.txt`](results/summary.txt).
 
 Every threshold and model weight is set on **Day 1 only**, and all performance numbers below are measured on **Day 2**, which the rules and model never saw.
+
+![Power BI dashboard](powerbi/dashboard.png)
+
+**Power BI:** open [`powerbi/Fraud Alert Dashboard.pbip`](powerbi/Fraud%20Alert%20Dashboard.pbip) in Power BI Desktop and click **Refresh**. The numbers are embedded in the file, so it needs no data download or connection.
 
 ---
 
