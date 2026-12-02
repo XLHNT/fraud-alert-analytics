@@ -58,6 +58,8 @@ for path in sorted((ROOT / "sql").glob("*.sql")):
         else:
             emit(f"{path.stem} #{i}", db.sql(stmt))
 
+db.execute(f"COPY (SELECT * FROM case_queue ORDER BY case_id) TO '{(OUT / 'case_queue.csv').as_posix()}' (HEADER)")
+
 # --- Model benchmark: logistic regression trained on Day 1, scored on Day 2 -------------
 features = [f"v{i}" for i in range(1, 29)] + ["ln(amount + 1)"]
 train = np.array(db.sql(f"SELECT {', '.join(features)}, is_fraud FROM txn WHERE day = 0").fetchall())

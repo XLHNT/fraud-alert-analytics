@@ -60,6 +60,43 @@ alerts_reviewed_per_day | frauds_caught | recall_pct | precision_pct | fraud_eur
 800 | 177 | 83.9 | 22.1 | 17490.0 | 4000 | 13490.0
 1600 | 178 | 84.4 | 11.1 | 18319.0 | 8000 | 10319.0
 
+## 05_investigations #2
+triage | cases | confirmed_fraud | false_alarms | hit_rate_pct | confirmed_fraud_eur
+All cases | 172 | 158 | 14 | 91.9 | 15447.0
+Escalate | 120 | 112 | 8 | 93.3 | 13287.0
+Standard review | 52 | 46 | 6 | 88.5 | 2160.0
+
+## 05_investigations #4
+typology | frauds | fraud_eur | caught_by_rule | caught_pct | no_signal_at_all
+1. Card testing (<= EUR 1) | 70 | 45.0 | 57 | 81.4 | 6
+2. Night-time (00:00-05:59) | 44 | 3714.0 | 40 | 90.9 | 4
+3. Daytime, normal value | 80 | 7719.0 | 53 | 66.3 | 16
+4. High value (>= EUR 500) | 17 | 15411.0 | 8 | 47.1 | 7
+
+## 05_investigations #5
+missed_frauds | missed_eur | median_eur | at_or_under_1_eur | during_business_hours
+33 | 8570.0 | 19.95 | 6 | 20
+
+## 05_investigations #6
+signal | in_confirmed_cases | in_false_alarms | hit_rate_when_fired_pct
+V10 | 150 | 12 | 92.6
+V12 | 143 | 13 | 91.7
+V14 | 150 | 11 | 93.2
+V17 | 142 | 14 | 91.0
+
+## 05_investigations #7
+case_id | hour | amount_eur | points | signals_fired | triage | outcome
+C-0001 | 22 | 25691.16 | 4 | V14, V17, V12, V10 | Escalate | False alarm - close
+C-0002 | 18 | 1504.93 | 4 | V14, V17, V12, V10 | Escalate | Confirmed fraud
+C-0003 | 13 | 925.31 | 4 | V14, V17, V12, V10 | Escalate | Confirmed fraud
+C-0004 | 14 | 727.91 | 4 | V14, V17, V12, V10 | Escalate | Confirmed fraud
+C-0005 | 14 | 723.21 | 4 | V14, V17, V12, V10 | Escalate | Confirmed fraud
+C-0006 | 16 | 667.55 | 4 | V14, V17, V12, V10 | Escalate | Confirmed fraud
+C-0007 | 1 | 600.73 | 4 | V14, V17, V12, V10 | Escalate | Confirmed fraud
+C-0008 | 14 | 592.9 | 4 | V14, V17, V12, V10 | Escalate | Confirmed fraud
+C-0009 | 22 | 390.0 | 4 | V14, V17, V12, V10 | Escalate | Confirmed fraud
+C-0010 | 22 | 349.08 | 4 | V14, V17, V12, V10 | Escalate | Confirmed fraud
+
 ## Model benchmark on Day 2 (same queue sizes)
 alerts_per_day | rule_frauds | rule_recall_pct | model_frauds | model_recall_pct | model_precision_pct | model_fraud_eur_stopped
 50 | 50 | 23.7 | 48 | 22.7 | 96.0 | 2504

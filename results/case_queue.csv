@@ -1,0 +1,173 @@
+case_id,txn_id,hour,amount_eur,points,signals_fired,triage,outcome
+C-0001,274772,22,25691.16,4,"V14, V17, V12, V10",Escalate,False alarm - close
+C-0002,249168,18,1504.93,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0003,203329,13,925.31,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0004,212645,14,727.91,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0005,215133,14,723.21,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0006,226815,16,667.55,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0007,149875,1,600.73,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0008,215985,14,592.9,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0009,279864,22,390.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0010,276865,22,349.08,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0011,154695,4,346.94,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0012,221019,15,320.01,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0013,150664,2,316.06,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0014,150663,2,316.06,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0015,149601,1,261.22,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0016,281145,23,245.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0017,150666,2,209.65,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0018,218443,15,195.66,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0019,150670,2,188.52,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0020,150669,2,188.52,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0021,156991,6,186.13,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0022,154455,4,147.87,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0023,222134,15,144.8,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0024,172788,9,144.62,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0025,263325,20,127.14,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0026,235645,17,122.68,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0027,214663,14,120.54,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0028,164956,8,119.99,4,"V14, V17, V12, V10",Escalate,False alarm - close
+C-0029,154721,4,119.74,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0030,150680,2,104.03,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0031,150681,2,104.03,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0032,154671,4,104.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0033,150698,2,97.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0034,251905,19,94.82,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0035,230477,16,94.82,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0036,204504,13,84.28,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0037,157872,6,80.22,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0038,150667,2,78.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0039,150668,2,78.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0040,150645,2,75.86,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0041,163587,8,65.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0042,243548,18,57.73,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0043,149523,1,52.69,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0044,178209,10,45.51,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0045,150926,2,45.48,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0046,150661,2,44.9,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0047,150662,2,44.9,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0048,181967,10,40.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0049,208652,14,39.45,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0050,150693,2,37.93,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0051,249608,18,35.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0052,151808,2,33.59,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0053,150678,2,30.31,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0054,150679,2,30.31,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0055,163770,8,19.99,4,"V14, V17, V12, V10",Escalate,False alarm - close
+C-0056,149870,1,18.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0057,163150,8,17.06,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0058,150716,2,11.4,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0059,177196,10,11.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0060,241446,17,10.7,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0061,152296,3,9.82,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0062,152224,2,8.64,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0063,150648,2,8.54,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0064,213117,14,8.3,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0065,154698,4,7.59,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0066,249829,18,6.74,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0067,255404,19,4.97,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0068,262561,20,4.69,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0069,251867,19,3.9,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0070,153824,3,2.28,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0071,154372,4,2.28,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0072,154677,4,2.28,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0073,154961,4,2.27,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0074,151463,2,1.63,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0075,151520,2,1.63,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0076,154878,4,1.52,4,"V14, V17, V12, V10",Escalate,False alarm - close
+C-0077,147549,0,1.18,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0078,229713,16,1.18,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0079,238223,17,1.1,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0080,153836,3,1.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0081,150602,2,1.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0082,223573,15,1.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0083,243849,18,1.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0084,243750,18,1.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0085,243700,18,1.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0086,149774,1,1.0,4,"V14, V17, V12, V10",Escalate,False alarm - close
+C-0087,223619,15,1.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0088,154694,4,1.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0089,192530,12,1.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0090,149865,1,1.0,4,"V14, V17, V12, V10",Escalate,False alarm - close
+C-0091,151012,2,1.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0092,151010,2,1.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0093,149866,1,1.0,4,"V14, V17, V12, V10",Escalate,False alarm - close
+C-0094,151009,2,1.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0095,151008,2,1.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0096,151007,2,1.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0097,150688,2,1.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0098,150685,2,1.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0099,223367,15,1.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0100,249964,18,0.77,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0101,250762,19,0.77,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0102,251478,19,0.77,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0103,252125,19,0.77,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0104,252775,19,0.77,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0105,262827,20,0.77,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0106,263275,20,0.77,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0107,190042,11,0.76,4,"V14, V17, V12, V10",Escalate,False alarm - close
+C-0108,235635,17,0.76,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0109,157869,6,0.76,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0110,263878,20,0.38,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0111,150655,2,0.01,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0112,212517,14,0.01,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0113,243394,18,0.01,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0114,234575,17,0.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0115,226878,16,0.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0116,154719,4,0.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0117,154669,4,0.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0118,154720,4,0.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0119,156989,6,0.0,4,"V14, V17, V12, V10",Escalate,Confirmed fraud
+C-0120,199897,12,1335.0,3,"V14, V17, V10",Escalate,Confirmed fraud
+C-0121,192585,12,362.55,3,"V14, V12, V10",Standard review,Confirmed fraud
+C-0122,158023,6,360.0,3,"V14, V17, V12",Standard review,False alarm - close
+C-0123,204065,13,345.0,3,"V14, V17, V10",Standard review,Confirmed fraud
+C-0124,258404,20,296.0,3,"V14, V17, V10",Standard review,Confirmed fraud
+C-0125,156862,6,209.69,3,"V14, V17, V12",Standard review,False alarm - close
+C-0126,190369,11,175.9,3,"V14, V17, V10",Standard review,Confirmed fraud
+C-0127,201602,13,130.21,3,"V14, V17, V10",Standard review,Confirmed fraud
+C-0128,167185,8,105.89,3,"V14, V17, V12",Standard review,Confirmed fraud
+C-0129,167306,8,105.89,3,"V14, V17, V12",Standard review,Confirmed fraud
+C-0130,189702,11,93.35,3,"V14, V17, V12",Standard review,Confirmed fraud
+C-0131,191545,11,80.9,3,"V14, V12, V10",Standard review,Confirmed fraud
+C-0132,280150,23,77.89,3,"V14, V17, V10",Standard review,Confirmed fraud
+C-0133,189588,11,67.9,3,"V14, V17, V10",Standard review,Confirmed fraud
+C-0134,247996,18,51.37,3,"V14, V17, V10",Standard review,Confirmed fraud
+C-0135,239500,17,50.0,3,"V14, V17, V10",Standard review,Confirmed fraud
+C-0136,268376,21,39.98,3,"V17, V12, V10",Standard review,Confirmed fraud
+C-0137,274476,22,39.9,3,"V14, V17, V10",Standard review,Confirmed fraud
+C-0138,149358,1,38.76,3,"V17, V12, V10",Standard review,Confirmed fraud
+C-0139,184380,11,25.0,3,"V14, V17, V10",Standard review,Confirmed fraud
+C-0140,154634,4,22.04,3,"V17, V12, V10",Standard review,Confirmed fraud
+C-0141,151731,2,18.96,3,"V17, V12, V10",Standard review,Confirmed fraud
+C-0142,223579,15,8.9,3,"V14, V17, V10",Standard review,Confirmed fraud
+C-0143,191360,11,4.87,3,"V14, V12, V10",Standard review,Confirmed fraud
+C-0144,274469,22,2.0,3,"V14, V17, V10",Standard review,False alarm - close
+C-0145,192383,12,2.0,3,"V14, V12, V10",Standard review,Confirmed fraud
+C-0146,221042,15,2.0,3,"V14, V17, V10",Standard review,Confirmed fraud
+C-0147,234634,17,1.59,3,"V14, V12, V10",Standard review,Confirmed fraud
+C-0148,234633,17,1.59,3,"V14, V12, V10",Standard review,Confirmed fraud
+C-0149,155304,5,1.52,3,"V17, V12, V10",Standard review,False alarm - close
+C-0150,154235,4,1.0,3,"V17, V12, V10",Standard review,Confirmed fraud
+C-0151,152020,2,1.0,3,"V17, V12, V10",Standard review,Confirmed fraud
+C-0152,149578,1,1.0,3,"V14, V12, V10",Standard review,Confirmed fraud
+C-0153,149868,1,1.0,3,"V17, V12, V10",Standard review,False alarm - close
+C-0154,149867,1,1.0,3,"V17, V12, V10",Standard review,False alarm - close
+C-0155,149588,1,1.0,3,"V14, V12, V10",Standard review,Confirmed fraud
+C-0156,203325,13,1.0,3,"V14, V17, V12",Standard review,Confirmed fraud
+C-0157,244005,18,1.0,3,"V14, V17, V12",Standard review,Confirmed fraud
+C-0158,244334,18,1.0,3,"V14, V17, V12",Standard review,Confirmed fraud
+C-0159,255557,19,0.77,3,"V14, V12, V10",Standard review,Confirmed fraud
+C-0160,230077,16,0.77,3,"V14, V12, V10",Standard review,Confirmed fraud
+C-0161,248972,18,0.76,3,"V14, V17, V10",Standard review,Confirmed fraud
+C-0162,280144,23,0.76,3,"V14, V17, V10",Standard review,Confirmed fraud
+C-0163,153886,3,0.76,3,"V14, V17, V12",Standard review,Confirmed fraud
+C-0164,235617,17,0.76,3,"V14, V17, V12",Standard review,Confirmed fraud
+C-0165,154685,4,0.01,3,"V17, V12, V10",Standard review,Confirmed fraud
+C-0166,248297,18,0.0,3,"V14, V12, V10",Standard review,Confirmed fraud
+C-0167,234706,17,0.0,3,"V14, V12, V10",Standard review,Confirmed fraud
+C-0168,237108,17,0.0,3,"V14, V12, V10",Standard review,Confirmed fraud
+C-0169,191691,11,0.0,3,"V14, V12, V10",Standard review,Confirmed fraud
+C-0170,154588,4,0.0,3,"V17, V12, V10",Standard review,Confirmed fraud
+C-0171,203701,13,0.0,3,"V14, V12, V10",Standard review,Confirmed fraud
+C-0172,201099,13,0.0,3,"V14, V12, V10",Standard review,Confirmed fraud
